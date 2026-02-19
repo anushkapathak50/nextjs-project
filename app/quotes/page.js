@@ -19,6 +19,7 @@ export default function Quotes() {
         <p key={q.id}>
           "{q.quote}" — {q.author}
         </p>
+        
       ))}
     </div>
   );
